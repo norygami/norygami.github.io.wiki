@@ -1,16 +1,18 @@
-File:AtlasDiscordNews.png|[[Atlas]]|link=Atlas
-File:Gany.png|[[Ganymede]]|link=Ganymede
-File:Daphne.png|[[Daphne]]|link=Daphne
-</gallery>
-</div>
-<gallery mode="packed-hover" widths=300px heights=300px caption=[[:Category:Organizations|Organizations]]>
-File:IIS.png|[[Ionian Intelligence Secretariat|IIS]]|link=Ionian Intelligence Secretariat
-File:CoExA.png|[[Commissariat for External Affairs|CoExA]]|link=Commissariat for External Affairs
-File:EnKAD.png|[[Endo-Kathartic Division|EnKAD]]|link=Endo-Kathartic Division
-</gallery>
-</div>
-<gallery mode="packed-hover" widths=300px heights=300px caption=[[:Category:Events|Events]] >
-File: arteria.png|[[Operation arteria]]|link=Operation arteria
-File: ATROPHY.png|[[ATROPHY]]|link=ATROPHY
-</gallery>
-</div>
+[[Atlas]]
+[[Ganymede]]
+[[Daphne]]
+
+[[:Category:Organizations|Organizations]]
+
+[[IIS]]
+
+
+[[Commissariat for External Affairs|CoExA]]
+
+[[Endo-Kathartic Division|EnKAD]]
+
+[[:Category:Events|Events]]
+
+[[Operation arteria]]
+
+[[ATROPHY]]
